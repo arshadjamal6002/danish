@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Optimization run artifacts (regenerated each run)
+trials/
+results/
+prototype_study.db
+baseline_run/
+
+# EnergyPlus scratch / audit files at project root
+*.audit
+*.bnd
+*.mtd
+*.mtr
+*.eso
+*.err
+*.end
+*.eio
+*.shd
+*.dxf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cursor workspace assets (not part of the project)
+.cursor/

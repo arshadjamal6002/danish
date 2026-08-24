@@ -1,0 +1,4 @@
+eppy>=0.5.63
+optuna>=3.0
+pandas>=2.0
+pyyaml>=6.0

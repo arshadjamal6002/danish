@@ -1,0 +1,38 @@
+# Design parameter search space for the optimization pipeline.
+# Edit choices/min/max here — no Python changes needed for bound tweaks.
+#
+# U-values are target nominal W/m²K; modify_idf.py maps them to material thickness edits.
+# shgc maps to WindowMaterial:Glazing solar transmittance (same as SHGC for simple glazing).
+
+study_name: type_ii_quarter_multi_param
+recommended_trials: 50
+
+parameters:
+  cooling_setpoint_c:
+    type: categorical
+    choices: [24.0, 25.0]
+
+  shgc:
+    type: categorical
+    choices: [0.35, 0.40, 0.45, 0.50, 0.60]
+
+  wall_u_value:
+    type: categorical
+    choices: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+
+  roof_u_value:
+    type: categorical
+    choices: [0.14, 0.20, 0.24, 0.32]
+
+  glazing_u_value:
+    type: categorical
+    choices: [1.5, 2.0, 3.0]
+
+  lpd:
+    type: categorical
+    choices: [3, 4, 5]
+
+  cop:
+    type: float
+    min: 3.8
+    max: 3.8
